@@ -1,0 +1,10 @@
+{
+  "6max": {
+    "UTG": "77+,A9s+,KTs+,QTs+,JTs,T9s,AJo+,KQo",
+    "HJ": "66+,A8s+,K9s+,QTs+,JTs,T9s,98s,AJo+,KQo",
+    "CO": "55+,A5s+,K9s+,Q9s+,J9s+,T9s,98s,87s,A9o+,KQo",
+    "BTN": "22+,A2s+,K7s+,Q8s+,J8s+,T8s+,98s,87s,76s,A2o+,K9o+,QTo+,JTo",
+    "SB": "55+,A2s+,K9s+,Q9s+,J9s+,T9s,98s,A9o+,KTo+,QTo+,JTo",
+    "BB": "any"
+  }
+}
